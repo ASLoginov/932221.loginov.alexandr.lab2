@@ -1,0 +1,56 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Times New Roman", Times, serif;
+    background:#fff;
+    color:#000;
+	font-size: 18px;
+}
+h1{
+    margin: 0;
+    padding: 12px 12px 36px 12px;
+    font-size: 28px;
+    font-weight: 700;
+    background: #EAEAEA;
+}
+.left{
+    float:left;
+    background:#C8FC98;
+    padding: 0px 10px;
+    line-height: 1.2;
+}
+.right{
+    float:right;
+    background:#FDE95E;
+    padding: 0px 10px;
+    line-height: 1.2;
+}
+.center{
+    overflow:hidden;
+    padding: 0px 10px;
+    line-height: 1.2;
+}
+.label{
+    font-weight:700;
+}
+.red{
+    font-style: italic;
+    color:red;
+    font-weight: bold;
+}
+.footer{
+    clear: both;
+    height: 30px;
+    background: #000;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer a{
+    color: #FFFF80;
+    text-decoration: underline;
+}
