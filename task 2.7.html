@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Task 2.7</title>
+<style>
+  html, body { margin: 0; padding: 0; }
+  body{
+    font-family: "Times New Roman", Times, serif;
+    background: #fff;
+  }
+  .blueviolet{
+    background: blueviolet;
+    width: 150px;
+    height: 100px;
+    color: white;
+  }
+  .darkred{
+    background: darkred;
+    width: 150px;
+    height: 100px;
+    position: relative;
+    color: white;
+    margin-top: 0;
+  }
+  .peru{
+    background: peru;
+    width: 150px;
+    height: 100px;
+    position: relative;
+    right: -30px;
+    bottom: 30px;
+    color: white;
+  }
+  .indianred{
+    background: indianred;
+    width: 600px;
+    height: 400px;
+    position: relative;
+    margin-top: 20px;
+    color: white;
+  }
+  .indigo{
+    background: indigo;
+    width: 300px;
+    height: 200px;
+    position: absolute;
+    right: 0;
+    bottom: 80px;
+    color: white;
+  }
+  .forestgreen{
+    background: forestgreen;
+    width: 100px;
+    height: 100px;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    color: white;
+  }
+</style>
+</head>
+<body>
+  <div class="blueviolet">It's a static div!</div>
+  <div class="darkred">It's a relative div!</div>
+  <div class="peru">It's a relative div!</div>
+  <div class="indianred">
+    It's a relative div!
+    <div class="indigo">It's an absolute div with relative parent!</div>
+  </div>
+  <div class="forestgreen">It's a fixed div!</div>
+</body>
+</html>
